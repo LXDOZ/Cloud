@@ -100,7 +100,8 @@ const dockerCommands = [
     detail: 'สร้าง Docker image ของ Quasar frontend',
   },
   {
-    command: 'docker run -d -p 8080:80 --name my-quasar-frontend-container my-quasar-frontend:latest',
+    command:
+      'docker run -d -p 8080:80 --name my-quasar-frontend-container my-quasar-frontend:latest',
     detail: 'รัน container และเปิดเข้าที่ localhost:8080',
   },
   {
