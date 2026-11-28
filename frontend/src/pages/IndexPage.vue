@@ -109,8 +109,20 @@ const dockerCommands = [
     detail: 'ตรวจสอบ container ที่กำลังทำงาน',
   },
   {
+    command: 'docker stop my-quasar-frontend-container',
+    detail: 'หยุด container ที่กำลังทำงาน ก่อนลบหรือสร้าง container ชื่อเดิมใหม่',
+  },
+  {
+    command: 'docker rm my-quasar-frontend-container',
+    detail: 'ลบ container ที่หยุดแล้ว เพื่อคืนชื่อให้ใช้งานใหม่',
+  },
+  {
     command: 'docker compose up -d --build',
     detail: 'สร้างและรันบริการ frontend จาก docker-compose.yml',
+  },
+  {
+    command: 'docker compose logs frontend',
+    detail: 'ดู log ของบริการ frontend เพื่อตรวจสอบการทำงานหรือข้อผิดพลาด',
   },
   {
     command: 'docker compose down',
