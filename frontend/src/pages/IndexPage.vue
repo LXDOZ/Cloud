@@ -62,6 +62,12 @@
             <q-item-section>
               <q-item-label>{{ item.title }}</q-item-label>
               <q-item-label caption>{{ item.detail }}</q-item-label>
+              <q-item-label v-if="item.fullName" caption>
+                ชื่อ-นามสกุล: {{ item.fullName }}
+              </q-item-label>
+              <q-item-label v-if="item.studentId" caption>
+                รหัสนักศึกษา: {{ item.studentId }}
+              </q-item-label>
             </q-item-section>
           </q-item>
         </q-list>

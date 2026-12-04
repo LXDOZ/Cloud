@@ -18,10 +18,12 @@ app.get('/api/demo', async (_req, res, next) => {
       git: {
         title: 'Advanced Git Workflow',
         detail: 'ใช้ feature branch และตรวจการเปลี่ยนแปลงผ่าน Pull Request',
+        fullName: 'เมธี ไชยมงคล',
       },
       docker: {
         title: 'Advanced Docker',
         detail: 'ใช้ healthcheck, network และ volume เพื่อรันหลายบริการด้วย Compose',
+        studentId: '6704101365',
       },
     })
   } catch (error) {
