@@ -1,0 +1,16 @@
+{
+  "name": "my-quasar-express-backend",
+  "version": "1.0.0",
+  "description": "Express API for the Quasar full-stack lab",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "private": true
+}
